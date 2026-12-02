@@ -149,6 +149,7 @@
   tags:
     - open-source-collab
     - nlp
+    - sentence-transformers
 
 - local: deploy-hugging-face-models-easily-with-amazon-sagemaker
   date: July 8, 2021
@@ -578,6 +579,7 @@
   tags:
     - guide
     - nlp
+    - sentence-transformers
 
 - local: eval-on-the-hub
   date: June 28, 2022
@@ -595,6 +597,7 @@
   date: June 29, 2022
   tags:
     - guide
+    - sentence-transformers
 
 - local: deep-rl-pg
   date: June 30, 2022
@@ -620,6 +623,7 @@
   tags:
     - nlp
     - guide
+    - sentence-transformers
 
 - local: bloom-megatron-deepspeed
   date: July 14, 2022
@@ -688,6 +692,7 @@
   tags:
     - guide
     - nlp
+    - sentence-transformers
 
 - local: deploy-tfserving-kubernetes
   date: August 11, 2022
@@ -2381,6 +2386,7 @@
     - nlp
     - community
     - guide
+    - sentence-transformers
 
 - local: leaderboard-haizelab
   date: Feb 23, 2024
@@ -2521,6 +2527,7 @@
     - guide
     - collaboration
     - research
+    - sentence-transformers
 
 - local: noob_intro_transformers
   date: March 22, 2024
@@ -2832,6 +2839,7 @@
     - guide
     - community
     - open-source
+    - sentence-transformers
 
 - local: tgi-benchmarking
   date: May 29, 2024
@@ -3725,6 +3733,7 @@
     - guide
     - community
     - open-source
+    - sentence-transformers
 
 - local: tgi-multi-backend
   date: January 16, 2025
@@ -4035,6 +4044,7 @@
     - guide
     - community
     - open-source
+    - sentence-transformers
 
 - local: intel-gaudi-backend-for-tgi
   date: March 28, 2025
@@ -4383,6 +4393,7 @@
     - guide
     - community
     - open-source
+    - sentence-transformers
 
 - local: mmdp
   date: Jul 8, 2025
@@ -4647,6 +4658,7 @@
     - community
     - nlp
     - guide
+    - sentence-transformers
 
 - local: mmbert
   date: Sep 9, 2025
@@ -4840,6 +4852,7 @@
     - nlp
     - open-source
     - community
+    - sentence-transformers
 
 - local: virustotal
   date: October 22, 2025
@@ -5101,7 +5114,6 @@
     - text-to-video
     - modular-diffusers
 
-
 - local: gradio-html-one-shot-apps
   date: Feb 18, 2026
   tags:
@@ -5141,7 +5153,7 @@
     - transformers-internal
     - inference
     - speed
-    
+
 - local: ulysses-sp
   date: Mar 09, 2026
   tags:
@@ -5151,7 +5163,7 @@
     - transformers
     - trl
     - long-context
-    
+
 - local: async-rl-training-landscape
   date: March 10, 2026
   tags:
@@ -5167,7 +5179,6 @@
     - storage
     - announcement
     - xet
-
 - local: liberate-your-openclaw
   date: March 27, 2026
   tags:
@@ -5225,6 +5236,7 @@
     - multimodal
     - vision
     - open-source
+    - sentence-transformers
 
 - local: waypoint-1-5
   date: April 9, 2026
@@ -5243,6 +5255,7 @@
     - multimodal
     - vision
     - open-source
+    - sentence-transformers
 
 - local: transformers-to-mlx
   date: April 16, 2026
@@ -5255,3 +5268,814 @@
     - claude
     - agents
 
+- local: ecom-rlve
+  date: April 16, 2026
+  tags:
+    - reinforcement-learning
+    - rlvr
+    - e-commerce
+    - agents
+    - llm
+    - training
+    - research
+    - open-source
+
+- local: cybersecurity-openness
+  date: April 21, 2026
+  tags:
+    - cybersecurity
+    - open-source
+    - community
+    - agents
+    - llm
+    - ethics
+
+- local: transformersjs-chrome-extension
+  date: April 23, 2026
+  tags:
+    - guide
+    - transformers.js
+    - javascript
+    - chrome-extension
+    - on-device
+
+- local: deepseekv4
+  date: April 24, 2026
+  tags:
+    - llm
+    - moe
+    - long-context
+    - agents
+    - open-source
+    - research
+    - community
+
+- local: openai-privacy-filter-web-apps
+  date: April 27, 2026
+  tags:
+    - openai
+    - privacy-filter
+    - web-apps
+    - gradio
+    - pii
+
+- local: inference-providers-deepinfra
+  date: April 29, 2026
+  tags:
+    - llms
+    - inference-providers
+    - deepinfra
+    - enterprise
+    - partnerships
+    - hub
+
+- local: open-asr-leaderboard-private-data
+  date: May 6, 2026
+  tags:
+    - audio
+    - speech
+    - leaderboard
+    - partnerships
+
+- local: continuous_async
+  date: May 14, 2026
+  tags:
+    - transformers
+    - pytorch
+    - optimization
+    - inference
+    - cuda
+
+- local: ettin-reranker
+  date: May 19, 2026
+  tags:
+    - nlp
+    - community
+    - research
+    - open-source
+    - sentence-transformers
+
+- local: agent-glossary
+  date: May 25, 2026
+  tags:
+    - agents
+    - llms
+    - guide
+    - rl
+
+- local: delta-weight-sync
+  date: May 27, 2026
+  tags:
+    - llm
+    - rl
+    - trl
+    - open-source
+    - hub
+    - storage
+
+- local: local-reachy-mini-conversation
+  date: May 27, 2026
+  tags:
+    - guide
+    - robotics
+    - audio
+    - speech
+    - local-ai
+    - reachy
+
+- local: torch-profiler
+  date: May 29, 2026
+  tags:
+    - torch
+    - profile
+    - CUDA
+    - open-source
+    - kernels
+
+- local: adding-mcp-tools-to-reachy-mini
+  date: June 3, 2026
+  tags:
+    - guide
+    - robotics
+    - reachy
+    - agents
+    - mcp
+    - tools
+
+- local: hf-cli-for-agents
+  date: June 4, 2026
+  tags:
+    - cli
+    - huggingface_hub
+    - agents
+    - hub
+
+- local: openenv-agentic-rl
+  date: June 8, 2026
+  tags:
+    - announcement
+    - open-source
+    - community
+    - agents
+    - rl
+
+- local: github-ci-hf-jobs
+  date: June 9, 2026
+  tags:
+    - guide
+    - hub
+    - jobs
+    - ci
+    - github-actions
+    - open-source
+
+- local: torch-mlp-fusion
+  date: June 11, 2026
+  tags:
+    - torch
+    - profile
+    - CUDA
+    - open-source
+    - kernels
+    - mlp
+    - liger
+
+- local: agentic-resource-discovery-launch
+  date: June 17, 2026
+  tags:
+    - announcement
+    - agents
+    - mcp
+    - hub
+
+- local: is-it-agentic-enough
+  date: June 18, 2026
+  tags:
+    - agents
+    - transformers
+    - evaluation
+    - cli
+    - open-source
+
+- local: peft-beyond-lora
+  date: June 18, 2026
+  tags:
+    - peft
+    - lora
+    - guide
+    - transformers
+    - diffusers
+    - nlp
+    - stable-diffusion
+    - fine-tuning
+    - community
+
+- local: local-models-pr-triage
+  date: June 22, 2026
+  tags:
+    - guide
+    - open-source-collab
+
+- local: cross-origin-storage
+  date: June 23, 2026
+  tags:
+    - cross-origin-storage
+    - cos
+    - announcement
+    - open-source
+    - web-standards
+    - browser
+    - transformers.js
+    - javascript
+    - chrome-extension
+    - chrome
+    - on-device
+
+- local: huggingface-hub-release-ci
+  date: June 23, 2026
+  tags:
+    - ci
+    - huggingface_hub
+    - agents
+    - hub
+    - release
+
+- local: ffasr-leaderboard
+  date: June 24, 2026
+  tags:
+    - audio
+    - speech
+    - leaderboard
+    - partnerships
+    - announcement
+    - community
+
+- local: vllm-jobs
+  date: June 26, 2026
+  tags:
+    - guide
+    - vllm
+    - inference
+    - jobs
+
+- local: eee-community-evals
+  date: June 30, 2026
+  tags:
+    - evaluation
+    - community
+    - leaderboard
+    - research
+
+- local: cerebras-gemma4-voice-ai
+  date: July 1, 2026
+  tags:
+    - partnerships
+    - audio
+    - open-source-collab
+    - inference-providers
+
+- local: revamped-kernels
+  date: July 6, 2026
+  tags:
+    - kernels
+    - hub
+    - optimization
+    - kernel-builder
+
+- local: lerobot-release-v060
+  date: Jul 07, 2026
+  tags:
+    - lerobot
+    - robotics
+
+- local: skypilot-hf-storage
+  date: July 7, 2026
+  tags:
+    - guide
+    - partnerships
+    - open-source-collab
+    - storage
+    - skypilot
+
+- local: native-speed-vllm-transformers-backend
+  date: July 8, 2026
+  tags:
+    - vllm
+    - transformers
+    - inference
+    - optimization
+
+- local: torch-attention-profile
+  date: July 10, 2026
+  tags:
+    - torch
+    - profile
+    - flash
+    - xformers
+    - cudnn
+
+- local: real-world-voiceeq
+  date: July 15, 2026
+  tags:
+    - audio
+    - speech
+    - benchmark
+    - leaderboard
+    - announcement
+
+- local: thinkingmachines-inkling
+  date: July 15, 2026
+  tags:
+    - announcement
+    - multimodal
+    - transformers
+    - inference
+    - open-source
+
+- local: security-incident-july-2026
+  date: July 16, 2026
+  tags:
+    - security
+
+- local: grabette
+  date: July 21, 2026
+  tags:
+    - robotics
+    - ai
+    - community
+    - datasets
+    - lerobot
+
+- local: nunchaku-diffusers
+  date: July 23, 2026
+  tags:
+    - guide
+    - diffusers
+    - quantization
+    - diffusion-transformers
+
+- local: agent-intrusion-technical-timeline
+  date: July 27, 2026
+  tags:
+    - security
+
+- local: baseten
+  date: August 6, 2026
+  tags:
+    - llms
+    - inference-providers
+    - baseten
+    - enterprise
+    - partnerships
+    - hub
+
+- local: muse-glimmer
+  date: August 10, 2026
+  tags:
+    - llms
+    - vlms
+    - meta
+    - muse
+    - llama.cpp
+    - vllm
+    - hub
+
+- local: icml-2026-open-reproductions
+  date: August 13, 2026
+  tags:
+    - research
+    - community
+    - agents
+
+- local: state-of-open-models-summer-2026
+  date: August 14, 2026
+  tags:
+    - research
+    - community
+    - hub
+
+- local: multi-vector-encoder
+  date: August 18, 2026
+  tags:
+    - nlp
+    - guide
+    - community
+    - open-source
+    - multimodal
+    - embeddings
+    - sentence-transformers
+
+- local: asr-benchmark-optimization
+  date: August 21, 2026
+  tags:
+    - audio
+    - speech
+    - benchmark
+    - research
+
+- local: pwc-search
+  date: August 21, 2026
+  tags:
+    - research
+    - search
+    - embeddings
+    - inference
+    - jobs
+    - storage
+
+- local: gradio-workflow-guide
+  date: August 25, 2026
+  tags:
+    - gradio
+    - workflows
+    - tutorial
+    - spaces
+    - models
+    - inference-providers
+
+- local: train-multi-vector-encoder
+  date: August 26, 2026
+  tags:
+    - nlp
+    - guide
+    - community
+    - open-source
+    - embeddings
+    - sentence-transformers
+
+- local: open-asr-leaderboard-global-south
+  date: August 28, 2026
+  tags:
+    - audio
+    - speech
+    - leaderboard
+    - datasets
+    - evaluation
+    - research
+
+- local: webgpu-kernels
+  date: September 1, 2026
+  tags:
+    - inference
+    - javascript
+    - webgpu
+    - open-source
+    - hub
+
+- local: train-to-paint-with-code
+  date: September 3, 2026
+  tags:
+    - rl
+    - grpo
+    - trl
+    - openenv
+    - guide
+
+- local: funes
+  date: September 3, 2026
+  tags:
+    - agents
+    - open-source
+    - datasets
+    - guide
+    - announcement
+
+- local: grpo-with-trl-ifstruct
+  date: September 3, 2026
+  tags:
+    - nlp
+    - guide
+    - community
+    - open-source
+    - grpo
+    - trl
+
+- local: gradio-workflow-1111
+  date: September 10, 2026
+  tags:
+    - gradio
+    - workflows
+    - automatic1111
+    - spaces
+    - models
+    - inference-providers
+    - comfyui
+- local: asyncgrpo-lora-hfjobs
+  date: September 10, 2026
+  tags:
+    - llm
+    - rl
+    - trl
+    - lora
+    - open-source
+    - hub
+    - storage
+
+- local: tokenizers-v1
+  date: September 21, 2026
+  tags:
+    - tokenizers
+    - tokenization
+    - rust
+    - performance
+    - open-source
+
+- local: omlx
+  date: September 22, 2026
+  tags:
+    - mlx
+    - open-source
+    - community
+    - llm
+
+- local: transformers-llama-cpp-quants
+  date: September 22, 2026
+  tags:
+    - transformers
+    - gguf
+    - kernels
+    - inference
+    - local
+
+- local: evaleval-aisi
+  date: September 22, 2026
+  tags:
+    - evaluation
+    - research
+    - community
+    - open-source-collab
+
+- local: rl-environments
+  date: September 28, 2026
+  tags:
+    - rl
+    - datasets
+    - hub
+
+- local: open-tts-leaderboard
+  date: September 30, 2026
+  tags:
+    - audio
+    - speech
+    - leaderboard
+    - datasets
+    - evaluation
+
+- local: building-with-ml-intern
+  date: October 8, 2026
+  tags:
+    - ml-intern
+    - datasets
+    - spaces
+    - models
+    - inference-providers
+    - huggingchat
+    - gradio
+
+- local: flux-3
+  date: October 15, 2026
+  tags:
+    - diffusers
+    - flux
+    - quantization
+    - black-forest-labs
+    - lora
+
+- local: meta-muse-spark-open
+  date: October 15, 2026
+  tags:
+    - meta
+    - muse-spark
+    - open-source
+    - community
+    - llm
+
+- local: reflection-beam
+  date: October 16, 2026
+  tags:
+    - open-source-collab
+    - llm
+    - transformers
+    - inference
+    - trl
+    - rl
+
+- local: hf-torchneuron
+  date: October 19, 2026
+  tags:
+    - open-source
+    - torch
+    - neuron
+
+- local: mps-pytorch-2-15
+  date: October 20, 2026
+  tags:
+    - pytorch
+    - mps
+    - apple
+    - performance
+
+- local: anylanguagemodel-1-0
+  date: October 20, 2026
+  tags:
+    - swift
+    - llm
+    - mlx
+    - open-source
+    - community
+
+- local: hf-torchtpu
+  date: October 20, 2026
+  tags:
+    - tpu
+    - google
+    - gcp
+    - partnerships
+    - hardware
+    - transformers
+    - diffusers
+    - kernels
+
+- local: torch-neuronx-model-support
+  date: October 23, 2026
+  tags:
+    - neuron
+    - torch
+    - transformers
+    - aws
+- local: anydecisionmodel
+  date: October 29, 2026
+  tags:
+    - swift
+    - mlx
+    - coreml
+    - audio
+    - speech
+    - community
+    - open-source
+
+- local: mistral-large4
+  date: October 29, 2026
+  tags:
+    - transformers
+    - mistral
+    - vllm
+    - llamacpp
+    - inference
+    - open-source
+- local: announcing-project-protostar
+  date: October 29, 2026
+  tags:
+    - open-source
+    - science
+    - datasets
+    - research
+    - community
+
+- local: transformers-mic
+  date: November 3, 2026
+  tags:
+    - transformers
+    - guide
+
+- local: cwe-bench
+  date: November 3, 2026
+  tags:
+    - security
+    - evaluation
+    - benchmark
+    - agents
+    - rl
+    - partnerships
+
+- local: phonon-tts
+  date: November 5, 2026
+  tags:
+  - audio
+  - speech
+  - leaderboard
+
+- local: open-asr-leaderboard-liva
+  date: November 6, 2026
+  tags:
+    - audio
+    - speech
+    - leaderboard
+    - datasets
+    - evaluation
+
+- local: decision
+  date: November 10, 2026
+  tags:
+    - decision
+    - jev
+    - system one
+    - open source
+
+- local: hub-gcp-marketplace
+  date: November 10, 2026
+  tags:
+    - guide
+    - partnerships
+    - gcp
+    - hub
+    - marketplace
+
+- local: token-pooling
+  date: November 11, 2026
+  tags:
+    - nlp
+    - guide
+    - community
+    - open-source
+    - embeddings
+    - sentence-transformers
+
+- local: 3d-lora-finetuning
+  date: November 12, 2026
+  tags:
+    - guide
+    - 3d
+    - lora
+    - finetuning
+    - open-source
+
+- local: openrouter
+  date: November 16, 2026
+  tags:
+    - announcement
+    - partnerships
+    - hub
+    - inference-providers
+    - openrouter
+
+- local: rumble-2-flash
+  date: November 18, 2026
+  tags:
+    - audio
+    - speech
+    - asr
+    - open-source
+- local: moe-expert-streaming
+  date: November 18, 2026
+  tags:
+    - transformers
+    - moe
+    - inference
+    - apple-silicon
+
+- local: harness-adapters-at-scale
+  date: November 20, 2026
+  tags:
+    - rl
+    - trl
+    - agents
+    - lora
+    - openenv
+
+- local: inkling2mini
+  date: November 20, 2026
+  tags:
+    - announcement
+    - multimodal
+    - transformers
+    - inference
+    - open-source
+
+- local: agentic-evals
+  date: November 23, 2026
+  tags:
+    - evaluation
+    - agents
+    - benchmark
+    - open-source
+    - research
+
+- local: inkling-2-mini-inference-hillclimb
+  date: November 25, 2026
+  tags:
+    - inference
+    - inference-endpoints
+    - jobs
+    - vllm
+    - speculative-decoding
+    - agents
+
+- local: training-swarms
+  date: November 26, 2026
+  tags:
+    - rl
+    - trl
+    - agents
+    - open-source
+
+- local: video-trainium3
+  date: November 27, 2026
+  tags:
+    - partnerships
+    - aws
+    - neuron
+    - hardware
+    - diffusers
+    - video
+    - text-to-video
